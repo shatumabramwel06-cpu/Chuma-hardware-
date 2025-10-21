@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chuma Hardware</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f8ff;
+            color: #222;
+        }
+        header {
+            background-color: #0057b7;
+            color: white;
+            text-align: center;
+            padding: 1.5rem 0;
+        }
+        nav {
+            background: #003f87;
+            display: flex;
+            justify-content: center;
+        }
+        nav a {
+            color: white;
+            padding: 1rem;
+            text-decoration: none;
+        }
+        nav a:hover {
+            background: #004f9f;
+        }
+        section {
+            padding: 2rem;
+            max-width: 900px;
+            margin: auto;
+        }
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1.5rem;
+        }
+        .product {
+            background: white;
+            border-radius: 10px;
+            padding: 1rem;
+            text-align: center;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+        .product img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        .btn-whatsapp {
+            display: inline-block;
+            margin-top: 0.5rem;
+            background-color: #25D366;
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .btn-whatsapp:hover {
+            background-color: #1da851;
+        }
+        footer {
+            background-color: #003f87;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Chuma Hardware</h1>
+        <p>Your trusted partner in quality building materials</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="home">
+        <h2>Welcome to Chuma Hardware</h2>
+        <p>Located in Kamkuywa, Chuma Hardware offers a wide range of quality construction and building materials at affordable prices. We are committed to excellent service and customer satisfaction.</p>
+    </section>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>Chuma Hardware has been serving the Kamkuywa community with reliable products and trustworthy service. Our goal is to make your building projects easier by providing everything you need under one roof.</p>
+    </section>
+
+    <section id="products">
+        <h2>Our Products</h2>
+        <div class="products">
+            <div class="product">
+                <img src="https://via.placeholder.com/220x160?text=Cement" alt="Cement">
+                <h3>Cement</h3>
+                <p>High quality cement for all your construction needs.</p>
+                <a href="https://wa.me/254708895688?text=Hello%20Chuma%20Hardware%2C%20I'm%20interested%20in%20buying%20cement." class="btn-whatsapp">Order on WhatsApp</a>
+            </div>
+            <div class="product">
+                <img src="https://via.placeholder.com/220x160?text=Iron+Sheets" alt="Iron Sheets">
+                <h3>Iron Sheets</h3>
+                <p>Durable and affordable iron sheets in various sizes.</p>
+                <a href="https://wa.me/254708895688?text=Hello%20Chuma%20Hardware%2C%20I'm%20interested%20in%20buying%20iron%20sheets." class="btn-whatsapp">Order on WhatsApp</a>
+            </div>
+            <div class="product">
+                <img src="https://via.placeholder.com/220x160?text=Nails" alt="Nails">
+                <h3>Nails</h3>
+                <p>Various sizes of nails available for all types of projects.</p>
+                <a href="https://wa.me/254708895688?text=Hello%20Chuma%20Hardware%2C%20I'm%20interested%20in%20buying%20nails." class="btn-whatsapp">Order on WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p><strong>Location:</strong> Kamkuywa, Kenya</p>
+        <p><strong>WhatsApp Orders:</strong> <a href="https://wa.me/254708895688" target="_blank">+254 708 895 688</a></p>
+        <p>Open: Monday - Saturday, 8:00 AM - 6:00 PM</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Chuma Hardware. All rights reserved.</p>
+    </footer>
+</body>
+</html>
